@@ -1,13 +1,11 @@
 #### Občine z vsemi povezavami
-
-![regije_brezzank](https://user-images.githubusercontent.com/88282373/220223097-6455f3d3-0543-4188-b77e-7f67a23bc112.svg)
+![regije_brezzank](https://user-images.githubusercontent.com/88282373/220380270-56bf6cf2-c0e9-4b34-9585-ba1043968417.svg)
 
 #### Občine, ki so med seboj povezane
-![povezani](https://user-images.githubusercontent.com/88282373/220224459-79fb90ea-7917-4a49-9986-67ec0dd3cbc0.svg)
+![povezani](https://user-images.githubusercontent.com/88282373/220380853-801a45c5-e056-48dc-8691-466f2b10a3ef.svg)
 
 #### Občine, ki želijo biti povezane
-
-![zelijo biti povezani](https://user-images.githubusercontent.com/88282373/220223252-1bfe8d92-fe24-4719-9353-95a5142990ce.svg)
+![zelijo biti povezani](https://user-images.githubusercontent.com/88282373/220382027-6696f6ad-e8c1-4ead-8be0-0ecc6b27e9e9.svg)
 
 #### Močne povezave, vse povezave
 ![močnepovezave](https://user-images.githubusercontent.com/88282373/220223313-fd276f6a-7b9f-41b8-9090-613f5bacf014.svg)
