@@ -3,8 +3,7 @@
 ![regije_brezzank](https://user-images.githubusercontent.com/88282373/220223097-6455f3d3-0543-4188-b77e-7f67a23bc112.svg)
 
 #### Občine, ki so med seboj povezane
-
-![močnepovezave](https://user-images.githubusercontent.com/88282373/220223180-2eeba0c6-ff29-4ce2-b4c4-d667bd5de758.svg)
+![povezani](https://user-images.githubusercontent.com/88282373/220224459-79fb90ea-7917-4a49-9986-67ec0dd3cbc0.svg)
 
 #### Občine, ki želijo biti povezane
 
