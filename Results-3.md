@@ -3,14 +3,26 @@ Razultati nove baze
 #### Q26A - občine, s katerimi želijo biti vključeni regijski DMO 
 ![Q26A](https://user-images.githubusercontent.com/88282373/222114488-696070e6-e8f1-45a8-bf34-b8a69d612398.svg)
 
+#### Q26A - Ciljna skupina V
+![CS_V](https://user-images.githubusercontent.com/88282373/222380412-8248f67e-77cf-4641-9e8e-ad33f3cfc277.svg)
+
+#### Q26A - Ciljna skupina S
+![CS_S](https://user-images.githubusercontent.com/88282373/222381721-54bf3a81-626b-4439-bee8-a772c97bbec5.svg)
+
+#### Q26A - Ciljna skupina N
+![CS_N](https://user-images.githubusercontent.com/88282373/222382379-70fa6356-2a85-451b-bf72-51bb97278127.svg)
+
 #### obcina - občina s katero sodelujejo preko VSEH znamk 
 ![obcine](https://user-images.githubusercontent.com/88282373/222114797-69b8c00c-d80b-4cf3-9cbb-c5ceec5e88ff.svg)
 
 #### TD_obcina - občina, s katero sodelujejo preko DESTINACIJSKIH znamk
-![TD](https://user-images.githubusercontent.com/88282373/222115059-58081cba-c8b8-4373-aa64-7192c55e624b.svg)
+![destinacijske](https://user-images.githubusercontent.com/88282373/222373089-9bfae5be-5655-474c-80d9-4ac3a9de2611.svg)
 
 #### TP_obcina - občina, s katero sodelujejo preko PRODUKTNIH znamk
-![TP](https://user-images.githubusercontent.com/88282373/222117013-b421d650-a5a8-4960-be1a-4b190e99c084.svg)
+![produktne znamke](https://user-images.githubusercontent.com/88282373/222372822-dd69aca1-41c8-48a9-91a3-02eed90aea76.svg)
 
 #### Q22D - občine, s katerimi želijo biti vključeni v VD 
+![5-q22d](https://user-images.githubusercontent.com/88282373/222372579-83bda968-b821-4b18-8990-a4601bcafb35.svg)
+
+
 
