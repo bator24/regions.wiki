@@ -1,5 +1,8 @@
 Razultati nove baze
 
+#### Prazno omrežje
+![prazno omrezje](https://user-images.githubusercontent.com/88282373/222748766-3be00981-2256-4224-b914-9cf28f7f0cf8.svg)
+
 #### Q26A - občine, s katerimi želijo biti vključeni regijski DMO 
 ![Q26A](https://user-images.githubusercontent.com/88282373/222114488-696070e6-e8f1-45a8-bf34-b8a69d612398.svg)
 
