@@ -1,5 +1,8 @@
 Razultati nove baze
 
+#### Združeno Q4 S in V in Q22D
+![Q22zdruzeno](https://user-images.githubusercontent.com/88282373/224041146-155c4a8f-d6d7-4838-8ff8-5359ae8cf187.svg)
+
 #### Združeno Q4 S in V in Q26A
 ![primer2](https://user-images.githubusercontent.com/88282373/223977041-4b09cb6c-a8ae-44e6-96db-233aa636f1d4.svg)
 
