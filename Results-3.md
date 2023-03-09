@@ -1,5 +1,8 @@
 Razultati nove baze
 
+#### Q26A brez imen
+![primerbreztock](https://user-images.githubusercontent.com/88282373/223967217-6336186b-6ae7-4775-856b-a9dc63e71c44.svg)
+
 #### Prazno omrežje
 ![prazno omrezje](https://user-images.githubusercontent.com/88282373/222748766-3be00981-2256-4224-b914-9cf28f7f0cf8.svg)
 
