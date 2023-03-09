@@ -1,7 +1,7 @@
 Razultati nove baze
 
-#### Združeno povezane in Q26A
-![primer2](https://user-images.githubusercontent.com/88282373/223970732-7dac7b74-d95b-453f-a39d-b0bca2262720.svg)
+#### Združeno Q4 S in V in Q26A
+![primer2](https://user-images.githubusercontent.com/88282373/223977041-4b09cb6c-a8ae-44e6-96db-233aa636f1d4.svg)
 
 #### Q26A brez imen
 ![primerbreztock](https://user-images.githubusercontent.com/88282373/223967217-6336186b-6ae7-4775-856b-a9dc63e71c44.svg)
